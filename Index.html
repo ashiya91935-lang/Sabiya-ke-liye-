@@ -1,0 +1,386 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Friendship Day Sabun! 🎈✨</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Poppins:wght@300;400;500;600;700&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        /* Dreamy Soft Blue + Soft Pink Gradient Background */
+        body {
+            background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 30%, #fbc2eb 70%, #ffdde1 100%);
+            min-height: 100vh;
+            color: #2d3436;
+            padding-bottom: 50px;
+            overflow-x: hidden;
+        }
+
+        .handwriting {
+            font-family: 'Caveat', cursive;
+        }
+
+        .glass-card {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.8);
+            border-radius: 24px;
+            padding: 25px;
+            margin: 20px auto;
+            max-width: 650px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center;
+        }
+
+        /* Header */
+        header {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+
+        .wishes-badge {
+            background: rgba(255, 255, 255, 0.9);
+            color: #3a86ff;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .hero-title {
+            font-size: 3.2rem;
+            color: #3a86ff;
+            line-height: 1;
+        }
+
+        .tag-ashu {
+            background: #4ea8de;
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-block;
+            margin: 5px;
+        }
+
+        .tag-sabun {
+            background: #ff8fa3;
+            color: white;
+            padding: 6px 18px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            display: inline-block;
+            margin: 5px;
+        }
+
+        /* Secret Tap Card */
+        .secret-card {
+            background: linear-gradient(135deg, #4ea8de, #ff8fa3);
+            color: white;
+            border-radius: 20px;
+            padding: 30px 20px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+        }
+
+        .secret-card:hover {
+            transform: scale(1.02);
+        }
+
+        /* Funny Joke Box */
+        .joke-box {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 18px;
+            padding: 20px;
+            margin-top: 10px;
+            border-left: 5px solid #ff8fa3;
+            text-align: left;
+        }
+
+        /* Interactive Quiz & Joke Buttons */
+        .quiz-btn {
+            background: white;
+            border: 2px solid #3a86ff;
+            color: #3a86ff;
+            padding: 10px 20px;
+            border-radius: 20px;
+            font-weight: 600;
+            margin: 8px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+
+        .quiz-btn:hover {
+            background: #3a86ff;
+            color: white;
+        }
+
+        /* Action Button */
+        .action-btn {
+            background: linear-gradient(135deg, #00b4d8, #ff8fa3);
+            color: white;
+            border: none;
+            padding: 13px 32px;
+            font-size: 1rem;
+            font-weight: 600;
+            border-radius: 30px;
+            cursor: pointer;
+            box-shadow: 0 5px 18px rgba(0, 0, 0, 0.12);
+            margin-top: 15px;
+            transition: transform 0.2s;
+        }
+
+        .action-btn:active {
+            transform: scale(0.96);
+        }
+
+        /* Flip Box Styling */
+        .flip-card {
+            background-color: transparent;
+            height: 120px;
+            perspective: 1000px;
+            margin-top: 15px;
+            cursor: pointer;
+        }
+
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            text-align: center;
+            transition: transform 0.6s;
+            transform-style: preserve-3d;
+        }
+
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 18px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 15px;
+            font-weight: 600;
+        }
+
+        .flip-card-front {
+            background: #e7f5ff;
+            color: #3a86ff;
+            border: 2px dashed #3a86ff;
+        }
+
+        .flip-card-back {
+            background: #ffe5ec;
+            color: #ff8fa3;
+            border: 2px dashed #ff8fa3;
+            transform: rotateY(180deg);
+        }
+
+        footer {
+            text-align: center;
+            color: #6c757d;
+            font-size: 0.85rem;
+            margin-top: 35px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <span class="wishes-badge">🎉 Happy Friendship Day 🎉</span>
+        <h1 class="hero-title handwriting">Ashu & Sabun ✨</h1>
+        <p style="color: #555; margin-top: 5px;">Our Aesthetic Blue 💙 & Pink 🩷 Universe</p>
+        <div>
+            <span class="tag-ashu">💙 Ashu</span>
+            <span class="tag-sabun">🧼 Sabun (Sabiya)</span>
+        </div>
+    </header>
+
+    <div style="padding: 0 15px;">
+
+        <!-- Secret Tap Card Section -->
+        <div class="glass-card">
+            <h3 style="margin-bottom: 12px; color: #2b2d42;">Ashu Ka Secret Message 🎁</h3>
+            <div class="secret-card" id="secretBox" onclick="revealSecret()">
+                <div id="secretText">
+                    <span style="font-size: 2rem;">🔒</span>
+                    <p style="font-weight: 600; margin-top: 8px;">Is card par tap karke Friendship Day message kholo!</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Funny Joke Corner -->
+        <div class="glass-card">
+            <h3 style="color: #2b2d42; margin-bottom: 8px;">Dedicated Joke Corner 🤣🧼</h3>
+            <p style="font-size: 0.85rem; color: #6c757d;">Special joke just for Sabun:</p>
+            
+            <div class="joke-box">
+                <p id="jokeText" style="font-size: 0.95rem; color: #2b2d42; line-height: 1.5;">
+                    <b>Teacher:</b> "Sabun, tum class mein itni chup kyu baithti ho?" <br>
+                    <b>Sabun:</b> "Ma'am, kyunki zyaada bolne se jhaag (foam) nikal aata hai!" 😂🧼
+                </p>
+            </div>
+
+            <button class="quiz-btn" style="margin-top: 15px; border-color: #ff8fa3; color: #ff8fa3;" onclick="nextJoke()">
+                Naya Joke Suno 🤪
+            </button>
+        </div>
+
+        <!-- Flip Card for Insta Vibe -->
+        <div class="glass-card">
+            <h3 style="color: #2b2d42; margin-bottom: 5px;">Insta Reel vs Reality 📱⚡</h3>
+            <p style="font-size: 0.85rem; color: #6c757d;">Card par click karke dekho sach kya hai!</p>
+            
+            <div class="flip-card" id="flipCard" onclick="toggleFlip()">
+                <div class="flip-card-inner">
+                    <div class="flip-card-front">
+                        <span>📲 Instagram Par: Roz 10 reels share karna! (Click to Flip)</span>
+                    </div>
+                    <div class="flip-card-back">
+                        <span>🗣️ Reality: Mile hue 2 saal ho gaye, par baatein abhi bhi school bench wali hain! 😂</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Sabiya (Sabun) Bestie Quiz -->
+        <div class="glass-card">
+            <h3 style="color: #2b2d42; margin-bottom: 8px;">The Sabun Quiz 🧩</h3>
+            <p style="font-size: 0.88rem; color: #6c757d; margin-bottom: 15px;">School mein hum dono class me sabse zyaada kya karte the?</p>
+            
+            <button class="quiz-btn" onclick="checkQuiz('wrong')">A) Bahut Shor & Ladai 📢</button>
+            <button class="quiz-btn" onclick="checkQuiz('right')">B) Chup-chap baith ke topper banna 🤫📚</button>
+
+            <p id="quizAnswer" style="margin-top: 12px; font-weight: bold; color: #ff8fa3;"></p>
+        </div>
+
+        <!-- Friendship Memory Stats -->
+        <div class="glass-card">
+            <h3 style="color: #2b2d42; margin-bottom: 15px;">Quick Friendship Stats 📊</h3>
+            <div style="display: flex; justify-content: space-around; flex-wrap: wrap; gap: 15px;">
+                <div>
+                    <h2 style="color: #4ea8de; font-size: 2rem;">2 Years</h2>
+                    <p style="font-size: 0.8rem; color: #6c757d;">Post-School Passed 🎓</p>
+                </div>
+                <div>
+                    <h2 style="color: #ff8fa3; font-size: 2rem;">Infinite</h2>
+                    <p style="font-size: 0.8rem; color: #6c757d;">Insta Reels Shared 📱</p>
+                </div>
+                <div>
+                    <h2 style="color: #3a86ff; font-size: 2rem;">100%</h2>
+                    <p style="font-size: 0.8rem; color: #6c757d;">Chup-Chap Baithne Ki Vibe 🤫</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Interactive Surprise Button -->
+        <div class="glass-card">
+            <h3 style="color: #2b2d42;">Send Friendship Day Love 🧼🎈</h3>
+            <p style="font-size: 0.88rem; color: #6c757d; margin-top: 5px;">Niche button daba kar dekh kya hota hai!</p>
+            <button class="action-btn" onclick="triggerMagic()">Celebrate Friendship Day! ✨💖</button>
+            <p id="magicStatus" style="margin-top: 10px; font-weight: bold; color: #4ea8de;"></p>
+        </div>
+
+    </div>
+
+    <footer>
+        Happy Friendship Day! Designed with 💙 & 🩷 by Ashu for Sabiya (Sabun)
+    </footer>
+
+    <!-- JavaScript Interactions -->
+    <script>
+        // Secret Card Reveal Function
+        function revealSecret() {
+            const box = document.getElementById('secretText');
+            box.innerHTML = `
+                <span style="font-size: 2rem;">💖🎈</span>
+                <p class="handwriting" style="font-size: 1.8rem; line-height: 1.3; margin-top: 5px;">
+                    "Happy Friendship Day Sabiya! 🌸 <br>Chahhe hum roz na milein ya Insta pe hi baat ho, tu humesha meri sabse best school friend rahegi!" 🧼✨
+                </p>
+            `;
+            document.getElementById('secretBox').style.background = "#ffffff";
+            document.getElementById('secretBox').style.color = "#2b2d42";
+            document.getElementById('secretBox').style.border = "2px dashed #ff8fa3";
+        }
+
+        // Joke Switcher Array
+        const jokes = [
+            "<b>Teacher:</b> 'Sabun, tum class mein itni chup kyu baithti ho?' <br><b>Sabun:</b> 'Ma'am, kyunki zyaada bolne se jhaag (foam) nikal aata hai!' 😂🧼",
+            "<b>Insta DM Reality:</b> <br>Ashu: 'Sabiya padhai kar le!' <br>Sabun: 'Pehle 50 reels dekh lu, fir sochungi!' 🤣📱",
+            "<b>School Life Rule:</b> <br>Chup baitho toh log 'Topper' samajhte hain... Aur hum dono ne is rule ka poora faida uthaya! 🤫💯",
+            "<b>Sabun Logic:</b> <br>School pass hue 2 saal ho gaye, par DMs mein baat aisi hoti hai jaise kal hi bench pe saath baithe the! ❤️✨"
+        ];
+        let currentJokeIndex = 0;
+
+        function nextJoke() {
+            currentJokeIndex = (currentJokeIndex + 1) % jokes.length;
+            document.getElementById('jokeText').innerHTML = jokes[currentJokeIndex];
+        }
+
+        // Flip Card Logic
+        function toggleFlip() {
+            document.getElementById('flipCard').classList.toggle('flipped');
+        }
+
+        // Quiz Logic
+        function checkQuiz(ans) {
+            const answerText = document.getElementById('quizAnswer');
+            if(ans === 'right') {
+                answerText.innerText = "Bilkul Sahi! Hum class ki sabse quiet aur cute toppers the! 💯🤫";
+            } else {
+                answerText.innerText = "Galat javab! Hum toh chup-chap baithne wale bache the na! 😂";
+            }
+        }
+
+        // Magic Hearts & Soap Float Animation
+        function triggerMagic() {
+            document.getElementById('magicStatus').innerText = "Happy Friendship Day! Blue 💙 & Pink 🩷 Hearts Sent!";
+            
+            for(let i = 0; i < 15; i++) {
+                setTimeout(() => {
+                    const heart = document.createElement('div');
+                    heart.innerText = ['💙', '🩷', '🧼', '✨', '🎈', '🌸', '💖'][Math.floor(Math.random() * 7)];
+                    heart.style.position = 'fixed';
+                    heart.style.left = Math.random() * 100 + 'vw';
+                    heart.style.bottom = '0px';
+                    heart.style.fontSize = '2rem';
+                    heart.style.transition = 'all 2.2s ease-out';
+                    heart.style.zIndex = '99';
+                    document.body.appendChild(heart);
+
+                    setTimeout(() => {
+                        heart.style.bottom = '100vh';
+                        heart.style.opacity = '0';
+                    }, 50);
+
+                    setTimeout(() => { heart.remove(); }, 2200);
+                }, i * 90);
+            }
+        }
+    </script>
+</body>
+</html>
